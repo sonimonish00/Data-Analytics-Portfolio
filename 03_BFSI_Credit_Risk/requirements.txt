@@ -1,7 +1,7 @@
 pandas
 numpy
+sqlalchemy
+psycopg2
+python-dotenv
 scikit-learn
-matplotlib
-seaborn
-jupyter
-imbalanced-learn
+xgboost

@@ -1,0 +1,6 @@
+# Ignore large dataset files in Credit Risk Project
+data/raw/*.csv
+data/processed/*.csv
+
+# Ignore Environment variables
+.env
