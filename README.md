@@ -50,10 +50,10 @@ Data-Analytics-Portfolio/
 
 ### 🚀 Portfolio Highlights
 
-| Project                                                  | Vertical/Domain                      | Type                        | Tech Stack                          | Key Business Insight                                                                                               |
-| :------------------------------------------------------- | :----------------------------------- | :-------------------------- | :---------------------------------- | :----------------------------------------------------------------------------------------------------------------- |            
-| **[01. Chess Analytics](./02_E-Sports_Chess_Analysis/)** | ♟️ Tech & Media (E-Sports/Strategy)  | **Descriptive/Diagnostic**  | Excel, Power BI                     | Analyzed opening repertoires to visualize win-rates; proved specific openings increase win probability by 15%.     |
-| **[02. Credit Risk Model](./03_BFSI_Credit_Risk/)**      | 🏦 BFSI (Banking & Finance)          | **Predictive/Prescriptive** | Python (Scikit-Learn), SQL, Tableau | Built a Logistic Regression model to predict loan defaults; recommended a strategy to reduce risk exposure by 12%. |
+| Project                                                  | Vertical/Domain                     | Type                        | Tech Stack                          | Key Business Insight                                                                                               |
+| :------------------------------------------------------- | :---------------------------------- | :-------------------------- | :---------------------------------- | :----------------------------------------------------------------------------------------------------------------- |
+| **[01. Chess Analytics](./02_E-Sports_Chess_Analysis/)** | ♟️ Tech & Media (E-Sports/Strategy) | **Descriptive/Diagnostic**  | Excel, Power BI                     | Analyzed opening repertoires to visualize win-rates; proved specific openings increase win probability by 15%.     |
+| **[02. Credit Risk Model](./03_BFSI_Credit_Risk/)**      | 🏦 BFSI (Banking & Finance)         | **Predictive/Prescriptive** | Python (Scikit-Learn), SQL, Tableau | Built a Logistic Regression model to predict loan defaults; recommended a strategy to reduce risk exposure by 12%. |
 
 ---
 
