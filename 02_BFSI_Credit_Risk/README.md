@@ -130,7 +130,7 @@ This script reads `filtered_loans.csv`, engineers final features, and trains the
 ## 📂 Repository Structure
 
 ```text
-03_BFSI_CREDIT_RISK/
+02_BFSI_CREDIT_RISK/
 ├── dashboards/
 │   ├── Credit_Risk_AI_Dashboard.twbx      <-- Interactive Tableau Workbook
 │   ├── Final_Credit_Risk_Dashboard.pdf    <-- Static Export for reports
