@@ -13,40 +13,12 @@ Data-Analytics-Portfolio/
 │
 ├── .gitignore                   <-- CRITICAL: Ignores virtual envs, .DS_Store, and large data files
 ├── README.md                    <-- The Main Portfolio Landing Page
-│
+|
 │   # -----------------------------------------------------------------------
-│   # PROJECT 1: RETAIL / E-COMMERCE (Vertical: Logistics, Trade & Services)
-│   # Focus: Engineering + Full Stack Analytics (Python -> SQL -> Tableau)
-│   # -----------------------------------------------------------------------
-├── 01_Ecomm_Retail_E2E/
-│   ├── README.md                <-- 𝗣𝗿𝗲𝘀𝗰𝗿𝗶𝗽𝘁𝗶𝘃𝗲 𝗔𝗻𝗮𝗹𝘆𝘁𝗶𝗰𝘀 (Recommendation) & Project-specific docs
-│   ├── requirements.txt         <-- Libraries: selenium, pandas, sqlalchemy, scikit-learn
-│   │
-│   ├── data/
-│   │   ├── raw/                 <-- Scraped JSON/CSVs (e.g., amazon_prices.csv)
-│   │   └── processed/           <-- Cleaned CSVs ready for SQL import
-│   │
-│   ├── scripts/                 <-- The Automation Engines (Data Engineering)
-│   │   ├── 01_scraper_bot.py    <-- Selenium/BS4 script
-│   │   └── 02_cleaning_etl.py   <-- Pandas script to clean & push to SQL
-│   │
-│   ├── sql/                        <-- 𝗗𝗶𝗮𝗴𝗻𝗼𝘀𝘁𝗶𝗰 𝗔𝗻𝗮𝗹𝘆𝘁𝗶𝗰𝘀 (Database Logic)
-│   │   ├── schema_setup.sql        <-- CREATE TABLE code (Star Schema design)
-│   │   └── analytical_queries.sql  <-- Complex queries used for analysis
-│   │
-│   ├── models/                      <-- 𝗣𝗿𝗲𝗱𝗶𝗰𝘁𝗶𝘃𝗲 𝗔𝗻𝗮𝗹𝘆𝘁𝗶𝗰𝘀 (ML Models)
-│   │   ├── churn_prediction.ipynb   <-- Notebook for Customer Churn (Logistic Regression)
-│   │   └── sales_forecasting.ipynb  <-- Notebook for Time Series
-│   │
-│   └── dashboards/                         <-- 𝗗𝗲𝘀𝗰𝗿𝗶𝗽𝘁𝗶𝘃𝗲 𝗔𝗻𝗮𝗹𝘆𝘁𝗶𝗰𝘀
-│       ├── Retail_Executive_Dashboard.twb  <-- Tableau Workbook
-│       └── images/                         <-- Screenshots of dashboard for the README
-│
-│   # -----------------------------------------------------------------------
-│   # PROJECT 2: E-SPORTS / STRATEGY (Vertical: Tech, Media & Strategy)
+│   # PROJECT 1: E-SPORTS / STRATEGY (Vertical: Tech, Media & Strategy)
 │   # Focus: Storytelling & Tool Mastery (Excel + Power BI)
 │   # -----------------------------------------------------------------------
-├── 02_E-Sports_Chess_Analysis/
+├── 01_E-Sports_Chess_Analysis/
 │   ├── README.md
 │   ├── data/                    <-- 𝗗𝗶𝗮𝗴𝗻𝗼𝘀𝘁𝗶𝗰 𝗔𝗻𝗮𝗹𝘆𝘁𝗶𝗰𝘀 (Power Query)
 │   │   ├── raw_games.csv        <-- Kaggle dataset
@@ -57,10 +29,10 @@ Data-Analytics-Portfolio/
 │       └── images/                      <-- Screenshots of dashboard
 │
 │   # -----------------------------------------------------------------------
-│   # PROJECT 3: BANKING (Vertical: BFSI)
+│   # PROJECT 2: BANKING (Vertical: BFSI)
 │   # Focus: Statistical Rigor & Business Logic (Python + SQL + Tableau)
 │   # -----------------------------------------------------------------------
-├── 03_BFSI_Credit_Risk/
+├── 02_BFSI_Credit_Risk/
 │   ├── README.md
 │   ├── requirements.txt
 │   ├── data/
@@ -79,30 +51,20 @@ Data-Analytics-Portfolio/
 ### 🚀 Portfolio Highlights
 
 | Project                                                  | Vertical/Domain                      | Type                        | Tech Stack                          | Key Business Insight                                                                                               |
-| :------------------------------------------------------- | :----------------------------------- | :-------------------------- | :---------------------------------- | :----------------------------------------------------------------------------------------------------------------- |
-| **[01. Retail E2E Pipeline](./01_Ecomm_Retail_E2E/)**    | 🛒 Logistics & Trade (Retail/E-Comm) | **Full Stack**              | Python (Selenium), SQL, Tableau     | Developed a competitor price tracker and churn prediction model to identify high-risk customer segments.           |
-| **[02. Chess Analytics](./02_E-Sports_Chess_Analysis/)** | ♟️ Tech & Media (E-Sports/Strategy)  | **Descriptive/Diagnostic**  | Excel, Power BI                     | Analyzed opening repertoires to visualize win-rates; proved specific openings increase win probability by 15%.     |
-| **[03. Credit Risk Model](./03_BFSI_Credit_Risk/)**      | 🏦 BFSI (Banking & Finance)          | **Predictive/Prescriptive** | Python (Scikit-Learn), SQL, Tableau | Built a Logistic Regression model to predict loan defaults; recommended a strategy to reduce risk exposure by 12%. |
+| :------------------------------------------------------- | :----------------------------------- | :-------------------------- | :---------------------------------- | :----------------------------------------------------------------------------------------------------------------- |            
+| **[01. Chess Analytics](./02_E-Sports_Chess_Analysis/)** | ♟️ Tech & Media (E-Sports/Strategy)  | **Descriptive/Diagnostic**  | Excel, Power BI                     | Analyzed opening repertoires to visualize win-rates; proved specific openings increase win probability by 15%.     |
+| **[02. Credit Risk Model](./03_BFSI_Credit_Risk/)**      | 🏦 BFSI (Banking & Finance)          | **Predictive/Prescriptive** | Python (Scikit-Learn), SQL, Tableau | Built a Logistic Regression model to predict loan defaults; recommended a strategy to reduce risk exposure by 12%. |
 
 ---
 
 ### 📂 Project Details
 
-#### 1. [The "Hero" Project: Retail Competitor & Sales Analytics](./01_Ecomm_Retail_E2E/)
-
-- **The Goal:** Build a completely automated pipeline to track competitor pricing and analyze internal sales health.
-- **The Workflow:**
-  - **Extract:** Web scraped product data using `Selenium` & `BeautifulSoup`.
-  - **Process:** Cleaned data with `Pandas` and stored in a **PostgreSQL** database.
-  - **Analyze:** Performed Customer Churn modeling (Binary Classification) and Sales Forecasting.
-  - **Visualize:** Connected Tableau to the SQL database for a live executive dashboard.
-
-#### 2. [Chess Opening Analysis](./02_E-Sports_Chess_Analysis/)
+#### 1. [Chess Opening Analysis](./01_E-Sports_Chess_Analysis/)
 
 - **The Goal:** Translate complex game data into a visual story for non-technical users.
 - **The Workflow:** Used **Excel Power Query** for data transformation and **Power BI** for interactive filtering of chess opening effectiveness.
 
-#### 3. [BFSI Loan Default Prediction](./03_BFSI_Credit_Risk/)
+#### 2. [BFSI Loan Default Prediction](./02_BFSI_Credit_Risk/)
 
 - **The Goal:** Reduce financial risk by predicting bad loans before they are approved.
 - **The Workflow:** Used Python for **Diagnostic Analysis** (Correlation Matrices) to find root causes of default, and **Predictive Modeling** (Logistic Regression) to flag high-risk applicants.
