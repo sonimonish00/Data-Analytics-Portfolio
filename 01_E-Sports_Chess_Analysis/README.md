@@ -24,7 +24,7 @@ In competitive strategy (E-Sports/Chess), the margin for error is slim. Players 
 ## 📂 Repository Structure
 
 ```text
-02_E-Sports_Chess_Analysis/
+01_E-Sports_Chess_Analysis/
 ├── README.md
 ├── data/                    <-- Diagnostic Analytics (Power Query)
 │   ├── raw_games.csv        <-- Kaggle dataset
